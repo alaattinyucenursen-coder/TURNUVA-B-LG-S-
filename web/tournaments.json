@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:02:31+00:00",
+  "updated": "2026-12-05T13:03:05+00:00",
   "tournaments": [
     {
       "id": "tsf-1067",
@@ -15,48 +15,218 @@
       "website": "https://tr2026.tsf.org.tr/"
     },
     {
-      "id": "cr-1557214",
-      "name": "2026-2027 Öğretim Yılı Bahçelievler Gsim Okullar Arası Satranç Turnuvası",
+      "id": "cr-1559040",
+      "name": "5.12.26",
       "city": "",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
       "type": "il",
-      "timeControl": "15'+5\"",
-      "rounds": 7,
+      "timeControl": "",
+      "rounds": 6,
       "categories": [
         {
-          "name": "Minikler A Kızlar",
-          "url": "https://chess-results.com/tnr1557214.aspx?lan=1"
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1559040.aspx?lan=1"
         }
       ],
       "prizes": [],
       "source": "chess-results"
     },
     {
-      "id": "cr-1556611",
-      "name": "Uşak Gençler İl Birinciliği",
-      "city": "Uşak",
+      "id": "cr-1557969",
+      "name": "Yıldızlar (13-18) Satranç Ankara İl Birinciliği",
+      "city": "Ankara",
       "start": "2026-12-05",
       "end": "2026-12-06",
       "type": "il",
-      "timeControl": "45'+30\" EKLEMELİ TEMPO",
-      "rounds": 6,
+      "timeControl": "45 dakika + hamle başına 30 saniye eklemeli tempo",
+      "rounds": 5,
       "categories": [
         {
-          "name": "Satranç Turnuvası Gençler",
-          "url": "https://chess-results.com/tnr1556611.aspx?lan=1"
+          "name": "U13",
+          "url": "https://chess-results.com/tnr1557973.aspx?lan=1"
+        },
+        {
+          "name": "U13f",
+          "url": "https://chess-results.com/tnr1557958.aspx?lan=1"
+        },
+        {
+          "name": "U15",
+          "url": "https://chess-results.com/tnr1557969.aspx?lan=1"
+        },
+        {
+          "name": "U16f",
+          "url": "https://chess-results.com/tnr1557966.aspx?lan=1"
         }
       ],
       "prizes": [
-        "İlk üç dereceyi elde eden sporculara Kupa, İlk on dereceyi elde eden sporculara Madalya verilecektir."
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya verilecektir."
       ],
       "source": "chess-results",
-      "regulation": "http://www.usak.tsf.org.tr/images/1._2026/19._Gencler_l_Birinciligi/UAK_GENLER_SATRAN_UAK_L_BRNCL_YNERGES_1.pdf"
+      "regulation": "https://ankara.tsf.org.tr/images/2026/Il_Turnuvalar/yildizlar_yas/yildizlar.pdf"
     },
     {
-      "id": "cr-1557371",
+      "id": "cr-1558039",
+      "name": "2026 27 Salihli Küçükler (7-12) İlçe Birinciliği",
+      "city": "",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30''",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "8 Yaş Kızlar (2019)",
+          "url": "https://chess-results.com/tnr1558039.aspx?lan=1"
+        },
+        {
+          "name": "9 Yaş Kızlar (2018)",
+          "url": "https://chess-results.com/tnr1558041.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://manisa.tsf.org.tr/images/2025-2026/MANSA_KKLER_7-12_SATRAN_SALHL-LE_BRNCL_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1558977",
+      "name": "Kütahya Yıldızlar İl Birinciliği",
+      "city": "Kütahya",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45+30",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "15 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558974.aspx?lan=1"
+        },
+        {
+          "name": "16 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558977.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558244",
+      "name": "Beyoğlu Belediyesi Satranç Turnuvası",
+      "city": "İstanbul",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "35 DAKİKA + HAMLE BAŞINA 30 SANİYE EKLEMELİ TEMPO",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "A",
+          "url": "https://chess-results.com/tnr1558244.aspx?lan=1"
+        },
+        {
+          "name": "B",
+          "url": "https://chess-results.com/tnr1558247.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya,",
+        "En iyi kadın sporcu ile en iyi 12 yaş ve altı sporcuya Madalya verilecektir.",
+        "Diğer Ödüller",
+        "Kategorilerde oluşan final sıralamasına göre verilecek diğer ödüller aşağıdaki tablodaki gibidir.",
+        "Ayni Ödüller: Final Sıra A Kategorisi B Kategorisi 1.",
+        "₺ Decathlon Hediye Çeki 5.000 ₺ Decathlon Hediye Çeki 2.",
+        "₺ Decathlon Hediye Çeki"
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/beyoglubld/beyoglubld2026_yonerge.pdf"
+    },
+    {
+      "id": "cr-1558219",
+      "name": "Yıldızlar13-18 Yaş Tekirdağ Satranç İl Birinciliği",
+      "city": "Tekirdağ",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45 DAKİKA+ HAMLE BAŞINA 30 SANİYE EKLEMELİ TEMPO",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "13 Yaş Genel-kız",
+          "url": "https://chess-results.com/tnr1558219.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558228",
+      "name": "Zonguldak 3 Aralık Dünya Engelliler Günü Satranç Turnuvası",
+      "city": "Zonguldak",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "35'+30\" Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "(8 Yaş ve Altı ) 2019 ve 2020 Yıllarında Doğan Sporcular",
+          "url": "https://chess-results.com/tnr1558221.aspx?lan=1"
+        },
+        {
+          "name": "(açık ) 2012 ve Önceki Yıllarda Doğan Sporcular",
+          "url": "https://chess-results.com/tnr1558228.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; Birinci dereceyi elde eden sporcuya Kupa,",
+        "İlk dört dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "https://zonguldak.tsf.org.tr/images/ZONGULDAK_3_ARALIK_DNYA_ENGELLLER_GN_SATRAN_TURNUVASI.pdf"
+    },
+    {
+      "id": "cr-1558412",
+      "name": "Türkiye Kupası Satranç Kocaeli İl Birinciliği",
+      "city": "Kocaeli",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30''",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1558412.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558302",
+      "name": "Rize Dünya Engelliler Günü Satranç Turnuvası",
+      "city": "Rize",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "35+30 EKLEMELİ TEMPO",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "8 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1558302.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1557368",
       "name": "Nazilli 24 Kasım Öğretmenler Günü Satranç Turnuvası",
-      "city": "Aydın",
+      "city": "",
       "start": "2026-12-05",
       "end": "2026-12-06",
       "type": "il",
@@ -66,338 +236,72 @@
         {
           "name": "10 Yaş ve Altı",
           "url": "https://chess-results.com/tnr1557368.aspx?lan=1"
-        },
-        {
-          "name": "14 Yaş ve Altı",
-          "url": "https://chess-results.com/tnr1557370.aspx?lan=1"
-        },
-        {
-          "name": "Açık",
-          "url": "https://chess-results.com/tnr1557371.aspx?lan=1"
         }
       ],
       "prizes": [],
       "source": "chess-results"
     },
     {
-      "id": "cr-1557196",
-      "name": "Elazığ Küçükler İl Birinciliği",
-      "city": "Elazığ",
+      "id": "cr-1556492",
+      "name": "Dünya Engelliler Günü Satranç Turnuvası",
+      "city": "Tekirdağ",
       "start": "2026-12-05",
       "end": "2026-12-06",
       "type": "il",
-      "timeControl": "45'+30''",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Satranç Turnuvası 7 Yaş",
-          "url": "https://chess-results.com/tnr1557188.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 7 Yaş Kız",
-          "url": "https://chess-results.com/tnr1557191.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 8 Yaş",
-          "url": "https://chess-results.com/tnr1557193.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 9 Yaş",
-          "url": "https://chess-results.com/tnr1557196.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 11 Yaş",
-          "url": "https://chess-results.com/tnr1557203.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 12 Yaş",
-          "url": "https://chess-results.com/tnr1557205.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 12 Yaş Kız",
-          "url": "https://chess-results.com/tnr1557206.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa,",
-        "İlk beş dereceyi elde eden sporculara Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.elazig.tsf.org.tr/images/2026/KUCUKLER_VE_Yildizlar/KKLER_7-12_SATRAN_ELAZI_L_BRNCL.pdf"
-    },
-    {
-      "id": "cr-1557356",
-      "name": "Dünya Engelliler Günü Hızlı Satranç Turnuvası",
-      "city": "Muş",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "type": "il",
-      "timeControl": "10 Dakika + Hamle Başına 5 Saniye Eklemeli Tempo",
-      "rounds": 7,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1557356.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "İlk üç dereceyi elde eden sporculara Kupa verilecektir.",
-        "Diğer Ödüller",
-        "Kategorilerde oluşan final sıralamasına göre verilecek diğer ödüller aşağıdaki tablodaki gibidir.",
-        "Nakdi Ödüller: Final Sıra Ödüller 1.",
-        "₺ 2.",
-        "₺ 3.",
-        "₺ 4.",
-        "₺ 5."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.mus.tsf.org.tr/images/DNYA_ENGELLLER_GN_HIZLI_SATRAN_TURNUVASI.pdf"
-    },
-    {
-      "id": "cr-1557355",
-      "name": "Küçükler (7-8) Yaş Aydın İl Birinciliği",
-      "city": "Aydın",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "type": "il",
-      "timeControl": "45 Dakika+Hamle başına 30 saniye eklemeli tempo",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Satranç Turnuvası 7 Yaş",
-          "url": "https://chess-results.com/tnr1557346.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 7 Yaş Kız",
-          "url": "https://chess-results.com/tnr1557352.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 8 Yaş",
-          "url": "https://chess-results.com/tnr1557353.aspx?lan=1"
-        },
-        {
-          "name": "Satranç Turnuvası 8 Yaş Kız",
-          "url": "https://chess-results.com/tnr1557355.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.aydin.tsf.org.tr/images/Yonergeler2026/KKLER_7-8_YA_AYDIN_L_BRNCL_SATRAN_TURNUVASI.pdf"
-    },
-    {
-      "id": "cr-1557319",
-      "name": "2026 Türkiye Satranç Şampiyonası",
-      "city": "Düzce",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "type": "il",
-      "timeControl": "45’+30” EKLEMELİ TEMPO",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Küçükler Düzce İl Birinciliği 7 Yaş Genel 2020",
-          "url": "https://chess-results.com/tnr1557314.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Düzce İl Birinciliği 7 Yaş Kız 2020",
-          "url": "https://chess-results.com/tnr1557315.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Düzce İl Birinciliği 8 Yaş Genel 2019",
-          "url": "https://chess-results.com/tnr1557316.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Düzce İl Birinciliği 8 Yaş Kız 2019",
-          "url": "https://chess-results.com/tnr1557317.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Düzce İl Birinciliği 9 Yaş Genel 2018",
-          "url": "https://chess-results.com/tnr1557318.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Düzce İl Birinciliği 9 Yaş Kız 2018",
-          "url": "https://chess-results.com/tnr1557319.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1557241",
-      "name": "2.her Hamlede Hayat Var Kızılay Farkındalık Satranç Turnuvası",
-      "city": "",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "type": "il",
-      "timeControl": "35'+30\" EKLEMELİ TEMPO",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "C (1199 ve Altı Maksimum Kuvvet Puanına Sahip Sporcular)",
-          "url": "https://chess-results.com/tnr1557323.aspx?lan=1"
-        },
-        {
-          "name": "C 1199-ve-altı",
-          "url": "https://chess-results.com/tnr1557250.aspx?lan=1"
-        },
-        {
-          "name": "B (1200-1399 ve Arası Maksimum Kuvvet Puanına Sahip Sporcular)",
-          "url": "https://chess-results.com/tnr1557247.aspx?lan=1"
-        },
-        {
-          "name": "A (1400-1800 ve Arası Maksimum Kuvvet Puanına Sahip Sporcular)",
-          "url": "https://chess-results.com/tnr1557241.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa,",
-        "İlk on dereceyi elde eden sporculara Madalya verilecektir.",
-        "En iyi üç kadın sporcuya Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://izmir.tsf.org.tr/images/2026/12_ARALIK_2026/4_ODEMIS_HER_HAMLEDE_HAYAT_VAR/2.%20her%20hamlede%20hayat%20var%20kizilay%20farkindalik%20satran%20turnuvasi%20ynerges.pdf"
-    },
-    {
-      "id": "cr-1557287",
-      "name": "Bilfen Güzelbahçe Satranç Turnuvası",
-      "city": "",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "type": "il",
-      "timeControl": "35' + 30\" Eklemeli Zaman Temposu",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "7 Yaş",
-          "url": "https://chess-results.com/tnr1557283.aspx?lan=1"
-        },
-        {
-          "name": "8 Yaş",
-          "url": "https://chess-results.com/tnr1557284.aspx?lan=1"
-        },
-        {
-          "name": "10 Yaş",
-          "url": "https://chess-results.com/tnr1557285.aspx?lan=1"
-        },
-        {
-          "name": "12 Yaş",
-          "url": "https://chess-results.com/tnr1557286.aspx?lan=1"
-        },
-        {
-          "name": "14 Yaş",
-          "url": "https://chess-results.com/tnr1557287.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa,",
-        "İlk üç dereceyi elde eden sporculara Madalya",
-        "En iyi üç kadın sporcuya Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.izmir.tsf.org.tr/images/2026/12_ARALIK_2026/3_GUZELBAHCE_BILFEN/2_bilfen%20guzelbahce%20satranc%20turnuvasi%20yonergesi.pdf"
-    },
-    {
-      "id": "cr-1557273",
-      "name": "Malatya Engelliler Haftası Satranç Turnuvası",
-      "city": "Malatya",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "type": "il",
-      "timeControl": "35 dakika ve ilk hamleden itibaren 30 saniye eklemeli zaman temposu",
-      "rounds": 6,
+      "timeControl": "35'+30\"",
+      "rounds": 5,
       "categories": [
         {
           "name": "8 Yaş ve Altı",
-          "url": "https://chess-results.com/tnr1557273.aspx?lan=1"
+          "url": "https://chess-results.com/tnr1556492.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya,",
+        "İlk üç dereceyi elde eden kadın sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.tekirdag.tsf.org.tr/images/DNYA_ENGELLLER_GN_SATRAN_TURNUVASI.pdf"
+    },
+    {
+      "id": "cr-1558805",
+      "name": "2026 Tokat Yıldızlar İl Birinciliği",
+      "city": "Tokat",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30\"",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Satranç Turnuvası 14 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558800.aspx?lan=1"
         },
         {
-          "name": "10 Yaş ve Altı",
-          "url": "https://chess-results.com/tnr1557271.aspx?lan=1"
-        },
-        {
-          "name": "14 Yaş ve Altı",
-          "url": "https://chess-results.com/tnr1557270.aspx?lan=1"
-        },
-        {
-          "name": "Açık",
-          "url": "https://chess-results.com/tnr1557268.aspx?lan=1"
+          "name": "Satranç Turnuvası 15 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558805.aspx?lan=1"
         }
       ],
       "prizes": [],
       "source": "chess-results"
     },
     {
-      "id": "cr-1557255",
-      "name": "Mba Okulları Satranç Turnuvası",
-      "city": "İzmir",
+      "id": "cr-1558789",
+      "name": "2026-2027 Kayseri Yıldızlar İl Birinciliği",
+      "city": "Kayseri",
       "start": "2026-12-05",
-      "end": "2026-12-06",
+      "end": "2026-12-05",
       "type": "il",
-      "timeControl": "35'+30\" EKLEMELİ TEMPO",
-      "rounds": 7,
+      "timeControl": "45' + 30''",
+      "rounds": 5,
       "categories": [
         {
-          "name": "8 Yaş ve Altı [2020-2019 Doğumlu Sporcular]",
-          "url": "https://chess-results.com/tnr1557254.aspx?lan=1"
-        },
-        {
-          "name": "10 Yaş ve Altı [2018-2017 Doğumlu Sporcular]",
-          "url": "https://chess-results.com/tnr1557255.aspx?lan=1"
+          "name": "Satranç Turnuvası 13 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558789.aspx?lan=1"
         }
       ],
-      "prizes": [
-        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa,",
-        "İlk on dereceyi elde eden sporculara Madalya",
-        "İlk üç dereceyi elde eden en iyi kadın sporcuya Madalya verilecektir.",
-        "Diğer Ödüller",
-        "Kategorilerde oluşan final sıralamasına göre verilecek diğer ödüller aşağıdaki tablodaki gibidir.",
-        "Ayni Ödüller: Her Kategoride; Final Sıra"
-      ],
-      "source": "chess-results",
-      "regulation": "http://izmir.tsf.org.tr/images/2026/11_KASIM_2026/8_MBA_OKULLARI_SATRANC_TURNUVASI/mba%20okullari%20satran%20turnuvasi%20ynerges.pdf"
-    },
-    {
-      "id": "cr-1557253",
-      "name": "2027 Küçükler Balıkesir Satranç İl Birinciliği",
-      "city": "Balıkesir",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "type": "il",
-      "timeControl": "45' + 30\" Eklemeli Tempo",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "7 Yaş Genel",
-          "url": "https://chess-results.com/tnr1557243.aspx?lan=1"
-        },
-        {
-          "name": "7 Yaş Kızlar",
-          "url": "https://chess-results.com/tnr1557246.aspx?lan=1"
-        },
-        {
-          "name": "8 Yaş Genel",
-          "url": "https://chess-results.com/tnr1557248.aspx?lan=1"
-        },
-        {
-          "name": "8 Yaş Kızlar",
-          "url": "https://chess-results.com/tnr1557249.aspx?lan=1"
-        },
-        {
-          "name": "9 Yaş Genel",
-          "url": "https://chess-results.com/tnr1557252.aspx?lan=1"
-        },
-        {
-          "name": "9 Yaş Kızlar",
-          "url": "https://chess-results.com/tnr1557253.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa, İlk üç dereceyi elde eden sporculara Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://balikesir.tsf.org.tr/images/BALIKESR_KKLER_7-9_SATRAN_BALIKESR_BRNCL_YNERGES_1.pdf"
+      "prizes": [],
+      "source": "chess-results"
     },
     {
       "id": "cr-1556891",
@@ -425,38 +329,294 @@
       "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/kabatas/kabatas2026_yonerge.pdf"
     },
     {
-      "id": "cr-1556516",
-      "name": "2026-2027 Küçükler 9-10 Yaş Satranç Bursa İl Birinciliği",
-      "city": "Bursa",
+      "id": "cr-1557319",
+      "name": "2026 Türkiye Satranç Şampiyonası",
+      "city": "Düzce",
       "start": "2026-12-05",
       "end": "2026-12-06",
       "type": "il",
-      "timeControl": "45 Dakika+30 Saniye Eklemeli Tempo",
+      "timeControl": "45’+30” EKLEMELİ TEMPO",
       "rounds": 5,
       "categories": [
         {
-          "name": "9 Yaş Genel",
-          "url": "https://chess-results.com/tnr1556513.aspx?lan=1"
+          "name": "Küçükler Düzce İl Birinciliği 7 Yaş Kız 2020",
+          "url": "https://chess-results.com/tnr1557315.aspx?lan=1"
         },
         {
-          "name": "9 Yaş Kız",
-          "url": "https://chess-results.com/tnr1556514.aspx?lan=1"
+          "name": "Küçükler Düzce İl Birinciliği 7-9 Yaş",
+          "url": "https://chess-results.com/tnr1557314.aspx?lan=1"
         },
         {
-          "name": "10 Yaş Genel",
-          "url": "https://chess-results.com/tnr1556515.aspx?lan=1"
+          "name": "Küçükler Düzce İl Birinciliği 8 Yaş Genel 2019",
+          "url": "https://chess-results.com/tnr1557316.aspx?lan=1"
         },
         {
-          "name": "10 Yaş Kız",
-          "url": "https://chess-results.com/tnr1556516.aspx?lan=1"
+          "name": "Küçükler Düzce İl Birinciliği 8 Yaş Kız 2019",
+          "url": "https://chess-results.com/tnr1557317.aspx?lan=1"
+        },
+        {
+          "name": "Küçükler Düzce İl Birinciliği 9 Yaş Genel 2018",
+          "url": "https://chess-results.com/tnr1557318.aspx?lan=1"
+        },
+        {
+          "name": "Küçükler Düzce İl Birinciliği 9 Yaş Kız 2018",
+          "url": "https://chess-results.com/tnr1557319.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1556611",
+      "name": "Uşak Gençler İl Birinciliği",
+      "city": "Uşak",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30\" EKLEMELİ TEMPO",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Satranç Turnuvası Gençler",
+          "url": "https://chess-results.com/tnr1556611.aspx?lan=1"
         }
       ],
       "prizes": [
-        "Her Kategoride; İlk on dereceyi elde eden sporculara Madalya,",
-        "İlk üç sporcuya MBA Okulları tarafından Plaket verilecektir."
+        "İlk üç dereceyi elde eden sporculara Kupa, İlk on dereceyi elde eden sporculara Madalya verilecektir."
       ],
       "source": "chess-results",
-      "regulation": "http://www.bursa.tsf.org.tr/images/2026/Turnuvalar/yonerge26_kucukler_9-10yas.pdf"
+      "regulation": "http://www.usak.tsf.org.tr/images/1._2026/19._Gencler_l_Birinciligi/UAK_GENLER_SATRAN_UAK_L_BRNCL_YNERGES_1.pdf"
+    },
+    {
+      "id": "cr-1558864",
+      "name": "Küçükler (7-12) Satranç Bilecik Birinciliği",
+      "city": "Bilecik",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45' + 30''",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "9 Yaş Kızlar",
+          "url": "https://chess-results.com/tnr1558864.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558830",
+      "name": "Küçükler (7-8) Yaş Aydın İl Birinciliği",
+      "city": "Aydın",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45 Dakika+Hamle başına 30 saniye eklemeli tempo",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Satranç Turnuvası 8 Yaş Kız",
+          "url": "https://chess-results.com/tnr1558830.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.aydin.tsf.org.tr/images/EMEKTARLAR_SATRAN_AYDIN_L_BRNCL_1.pdf"
+    },
+    {
+      "id": "cr-1558757",
+      "name": "Küçükler ( 7 - 9 ) Satranç Osmaniye İl Birinciliği",
+      "city": "Osmaniye",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30\"",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "8 Yaş Kız",
+          "url": "https://chess-results.com/tnr1558755.aspx?lan=1"
+        },
+        {
+          "name": "9 Yaş",
+          "url": "https://chess-results.com/tnr1558787.aspx?lan=1"
+        },
+        {
+          "name": "9 Yaş Kız",
+          "url": "https://chess-results.com/tnr1558757.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results",
+      "regulation": "http://www.osmaniye.gov.tr/kurumlar/osmaniye.gov.tr/s/belgeler/osm_tel_rehberi.pdf"
+    },
+    {
+      "id": "cr-1557623",
+      "name": "Hatay Aralık Ayı Elo Satranç Turnuvası",
+      "city": "Hatay",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "60'+30\"",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "A",
+          "url": "https://chess-results.com/tnr1557623.aspx?lan=1"
+        },
+        {
+          "name": "B",
+          "url": "https://chess-results.com/tnr1557625.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558026",
+      "name": "Türkiye Kupası Satranç Afyonkarahisar İl Birinciliği",
+      "city": "Afyonkarahisar",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45 DAKİKA + 30 SANİYE EKLEMELİ TEMPO",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Turnuvası",
+          "url": "https://chess-results.com/tnr1558026.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558351",
+      "name": "Küçükler (7-12 Yaş) Satranç İstanbul-ümraniye Grubu İl Birinciliği",
+      "city": "İstanbul",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45' + 30 ''",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "8 Yaş Kız",
+          "url": "https://chess-results.com/tnr1558342.aspx?lan=1"
+        },
+        {
+          "name": "11 Yaş",
+          "url": "https://chess-results.com/tnr1558348.aspx?lan=1"
+        },
+        {
+          "name": "11 Yaş Kız",
+          "url": "https://chess-results.com/tnr1558349.aspx?lan=1"
+        },
+        {
+          "name": "12 Yaş",
+          "url": "https://chess-results.com/tnr1558351.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/kucukler/istkucukler_esenyurt_11-12yas_yonerge.pdf"
+    },
+    {
+      "id": "cr-1557804",
+      "name": "Muğla Küçükler İl Birinciliği",
+      "city": "Muğla",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30''",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Satranç Turnuvası 7 Genel",
+          "url": "https://chess-results.com/tnr1557804.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558659",
+      "name": "Adana Yıldızlar İl Birinciliği",
+      "city": "Adana",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45+30",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "13 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558659.aspx?lan=1"
+        },
+        {
+          "name": "15 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558661.aspx?lan=1"
+        },
+        {
+          "name": "15 Yaş Kızlar",
+          "url": "https://chess-results.com/tnr1558700.aspx?lan=1"
+        },
+        {
+          "name": "16 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558675.aspx?lan=1"
+        },
+        {
+          "name": "17 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558677.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa,",
+        "İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.adana.tsf.org.tr/images/YILDIZLAR_13-18_SATRAN_ADANA_L_BRNCL_2026.pdf"
+    },
+    {
+      "id": "cr-1558918",
+      "name": "Niğde 7-12 Yaş Küçükler İl Birinciliği",
+      "city": "Niğde",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30'",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Satranç Turnuvası 10 Yaş Genel",
+          "url": "https://chess-results.com/tnr1558918.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1558828",
+      "name": "Küçükler (7-12) Kırklareli İl Birinciliği",
+      "city": "Kırklareli",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "il",
+      "timeControl": "45'+30\" Eklemeli Tempo",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Satranç Turnuvası 11 Yaş",
+          "url": "https://chess-results.com/tnr1558828.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
     },
     {
       "id": "tsf-1119",
