@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:49:56+00:00",
+  "updated": "2026-12-08T15:16:40+00:00",
   "tournaments": [
     {
       "id": "tsf-1067",
@@ -29,63 +29,8 @@
           "url": "https://chess-results.com/tnr1557854.aspx?lan=1"
         }
       ],
-      "prizes": [
-        "Turnuvadan çıkarılan sporcular ödül ve kazanılmış haklardan yararlanamaz.",
-        "Hükmen yenilginin sporcunun ödül ve haklarına etkisi, hükmen yenilginin nedeni ve başhakemin kararı dikkate alınarak belirlenir.",
-        "Şampiyonada tabloda belirtildiği şekilde 1.500.000 ₺ ödül dağıtılacaktır.",
-        "Turlar Sporcu Sayısı Ödül Miktarı Ödül Miktarı Toplam Ön Elemede Elenen 10 10.000 ₺ 100.000 ₺ İlk 16 Maçlarında Elenen 8 20.000 ₺ 160.000 ₺ Çeyrek Finalde Elenen 4"
-      ],
-      "source": "chess-results",
-      "regulation": "https://tsf-s3.tsf.org.tr/tsf/uploads/2026_turkiye_sampiyonasi_cf11427c9f.pdf"
-    },
-    {
-      "id": "cr-1560363",
-      "name": "Küçükçekmece Gençlik Spor İlçe Müdürlüğü Okullar Arası Satranç Turnuvası",
-      "city": "",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "type": "il",
-      "timeControl": "15'+5\"",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1560367.aspx?lan=1"
-        },
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1560366.aspx?lan=1"
-        },
-        {
-          "name": "Gençler Genel",
-          "url": "https://chess-results.com/tnr1560376.aspx?lan=1"
-        },
-        {
-          "name": "Gençler Kızlar",
-          "url": "https://chess-results.com/tnr1560378.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Genel",
-          "url": "https://chess-results.com/tnr1560363.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Kızlar",
-          "url": "https://chess-results.com/tnr1560372.aspx?lan=1"
-        },
-        {
-          "name": "Yıldızlar Genel",
-          "url": "https://chess-results.com/tnr1560373.aspx?lan=1"
-        },
-        {
-          "name": "Yıldızlar Kızlar",
-          "url": "https://chess-results.com/tnr1560374.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk dört dereceyi elde eden takımların sporcularına Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/kcekmece2026_yonerge.pdf"
+      "prizes": [],
+      "source": "chess-results"
     },
     {
       "id": "cr-1560389",
@@ -106,14 +51,99 @@
       "source": "chess-results"
     },
     {
-      "id": "cr-1560663",
+      "id": "cr-1561045",
+      "name": "Şile İlçe Okul Sporları Satranç Turnuvası",
+      "city": "",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "type": "il",
+      "timeControl": "15'+5''",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Gençler Genel (2008-2012 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1561048.aspx?lan=1"
+        },
+        {
+          "name": "Gençler Kızlar (2008-2012 Yılları ve Arası Doğumlu Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1561049.aspx?lan=1"
+        },
+        {
+          "name": "Minikler A Kızlar (2008-2012 Yılları ve Arası Doğumlu Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1561045.aspx?lan=1"
+        },
+        {
+          "name": "Yıldızlar Genel (2012-2014 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1561047.aspx?lan=1"
+        },
+        {
+          "name": "Küçükler Genel (2015-2016 Yılları Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1561046.aspx?lan=1"
+        },
+        {
+          "name": "Minikler A Genel (2016-2018 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1561044.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Genel (2019-2020 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1561042.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Kızlar (2019-2020 Yılları Doğumlu Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1561043.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk dört dereceyi elde eden takımlara Kupa ve sporcularına Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/silivri2026_yonerge.pdf"
+    },
+    {
+      "id": "cr-1561033",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Minikler A Kızlar",
+      "city": "",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561033.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561032",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Minikler A Genel",
+      "city": "",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561032.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1560664",
       "name": "2026-2027 Okul Spor Faailyetleri Ankara Gençler Satranç İl Birinciliği",
       "city": "Ankara",
       "start": "2026-12-08",
       "end": "2026-12-10",
       "type": "il",
       "timeControl": "35 dakika + hamle başına 30 saniye eklemeli tempo",
-      "rounds": 5,
+      "rounds": 6,
       "categories": [
         {
           "name": "Genel Okul Takımları",
@@ -131,22 +161,170 @@
       "regulation": "http://ankara.tsf.org.tr/images/2026/okul_spr/il/gencler.pdf"
     },
     {
-      "id": "cr-1560371",
+      "id": "cr-1560367",
       "name": "Küçükçekmece Gençlik Spor İlçe Müdürlüğü Okullar Arası Satranç Turnuvası",
       "city": "",
       "start": "2026-12-08",
       "end": "2026-12-08",
       "type": "il",
       "timeControl": "15'+5\"",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Minikler A Genel",
+          "url": "https://chess-results.com/tnr1560369.aspx?lan=1"
+        },
+        {
+          "name": "Minikler A Kızlar",
+          "url": "https://chess-results.com/tnr1560371.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Kızlar",
+          "url": "https://chess-results.com/tnr1560367.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561030",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Minikler B Genel",
+      "city": "",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561030.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561031",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Minikler B Kızlar",
+      "city": "",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561031.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561037",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Yıldızlar Kızlar",
+      "city": "",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561037.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561036",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Yıldızlar Genel",
+      "city": "",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561036.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561035",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Küçükler Kızlar",
+      "city": "",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561035.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561034",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Küçükler Genel",
+      "city": "",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1561034.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561039",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Gençler Kızlar",
+      "city": "",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
       "rounds": 7,
       "categories": [
         {
           "name": "Genel",
-          "url": "https://chess-results.com/tnr1560371.aspx?lan=1"
-        },
+          "url": "https://chess-results.com/tnr1561039.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1561038",
+      "name": "2026-2027 Öğretim Yılı Maltepe Gençlik Spor İlçe Müdürlüğü Okullar Arası Satra Gençler Genel",
+      "city": "",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 6,
+      "categories": [
         {
           "name": "Genel",
-          "url": "https://chess-results.com/tnr1560369.aspx?lan=1"
+          "url": "https://chess-results.com/tnr1561038.aspx?lan=1"
         }
       ],
       "prizes": [],
