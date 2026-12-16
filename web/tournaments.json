@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T00:06:18+00:00",
+  "updated": "2026-12-16T15:10:47+00:00",
   "tournaments": [
     {
-      "id": "cr-1565744",
+      "id": "cr-1565745",
       "name": "2026-2027 Okul Spor Faailyetleri Ankara Yıldızlar Satranç İl Birinciliği",
       "city": "Ankara",
       "start": "2026-12-14",
@@ -27,14 +27,14 @@
       "regulation": "http://ankara.tsf.org.tr/images/2026/Okul_Sporlari/il/Kucukler/2025-2026_Okullararas_Mahalli__Ankara_Kkler_Satran_Turnuvas.pdf"
     },
     {
-      "id": "cr-1566413",
+      "id": "cr-1566416",
       "name": "Çerkezköy 2. Geleneksel Milli Eğitim Müdürlüğü Satranç Turnuvası",
       "city": "",
       "start": "2026-12-15",
       "end": "2026-12-16",
       "type": "il",
       "timeControl": "35 DAKİKA + HAMLE BAŞINA 30 SANİYE EKLEMELİ TEMPO",
-      "rounds": 5,
+      "rounds": 6,
       "categories": [
         {
           "name": "7 Yaş",
@@ -70,22 +70,44 @@
       "regulation": "http://tekirdag.tsf.org.tr/images/2026-2027/TURNUVALAR/ARALIK/MEM_CERKEZKOY/erkezky%202.%20geleneksel%20mll%20etm%20mdrl%20satran%20turnuvasi.pdf"
     },
     {
-      "id": "cr-1566877",
+      "id": "cr-1567342",
+      "name": "2026 – 2027 Öğretim Yılı Pendik Gsim Okullar Arası Satranç Turnuvası",
+      "city": "",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "type": "il",
+      "timeControl": "15'+5''",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Gençler Açık",
+          "url": "https://chess-results.com/tnr1567341.aspx?lan=1"
+        },
+        {
+          "name": "Gençler Kızlar",
+          "url": "https://chess-results.com/tnr1567342.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1566792",
       "name": "2026-2027 Okul Spor Faailyetleri Ankara Küçükler Satranç İl Birinciliği",
       "city": "Ankara",
       "start": "2026-12-16",
       "end": "2026-12-18",
       "type": "il",
-      "timeControl": "45 dakika + hamle başına 30 saniye eklemeli tempo",
-      "rounds": 6,
+      "timeControl": "35 dakika + hamle başına 30 saniye eklemeli tempo",
+      "rounds": 7,
       "categories": [
         {
           "name": "Genel Okul Takımları",
-          "url": "https://chess-results.com/tnr1566877.aspx?lan=1"
+          "url": "https://chess-results.com/tnr1566791.aspx?lan=1"
         },
         {
           "name": "Genel Okul Takımları",
-          "url": "https://chess-results.com/tnr1566791.aspx?lan=1"
+          "url": "https://chess-results.com/tnr1566877.aspx?lan=1"
         },
         {
           "name": "Kız Okul Takımları",
@@ -97,6 +119,89 @@
       ],
       "source": "chess-results",
       "regulation": "http://ankara.tsf.org.tr/images/2026/okul_spr/il/kucukler.pdf"
+    },
+    {
+      "id": "cr-1566517",
+      "name": "2026 Beşiktaş İlçe Okul Sporları Satranç Turnuvası",
+      "city": "",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "type": "il",
+      "timeControl": "15'+5''",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Minikler A Genel (2016-2018 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1566517.aspx?lan=1"
+        },
+        {
+          "name": "Minikler A Kızlar (2016-2018 Yılları ve Arası Doğumlu Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1566518.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Genel (2019-2020 Yıllarında Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1566341.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk dört dereceyi elde eden takımların sporcularına Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/besiktas2026_yonerge.pdf"
+    },
+    {
+      "id": "cr-1567557",
+      "name": "Antalya Yurtlig Satranç Turnuvası",
+      "city": "Antalya",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "type": "il",
+      "timeControl": "10'+05'' EKLEMELİ TEMPO",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Erkekler",
+          "url": "https://chess-results.com/tnr1567557.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk üç dereceyi elde eden sporculara Kupa verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://antalya.tsf.org.tr/images/2026-2027_ANATALYA/2026Kadinlar/ANTALYA_TRKYE_KADINLAR_SATRAN_ANTALYA_L_BRNCL_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1566482",
+      "name": "Arnavutköy İlçe Okul Sporları Satranç Turnuvası",
+      "city": "",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "type": "il",
+      "timeControl": "15'+5''",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Minikler A Genel (2016-2018 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1566484.aspx?lan=1"
+        },
+        {
+          "name": "Minikler A Kızlar (2016-2018 Yılları ve Arası Doğumlu Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1566485.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Genel (2019-2020 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1566482.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Kızlar (2019-2020 Yılları ve Arası Doğumlu Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1566483.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk dört dereceyi elde eden takımlara Kupa ve sporcularına Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/silivri2026_yonerge.pdf"
     },
     {
       "id": "tsf-1119",
@@ -215,6 +320,18 @@
       "source": "tsf"
     },
     {
+      "id": "tsf-100022",
+      "name": "2026 - 2027 Okul Sporları Grup Yarışmaları",
+      "city": "Adıyaman",
+      "start": "2027-04-01",
+      "end": "2027-04-05",
+      "type": "ulusal",
+      "categories": [],
+      "prizes": [],
+      "regulation": "https://www.tsf.org.tr/etkinlik/100022",
+      "source": "tsf"
+    },
+    {
       "id": "tsf-1099",
       "name": "2026 - 2027 Küçükler ve Yıldızlar Takım Şampiyonası Türkiye Finali",
       "city": "",
@@ -236,6 +353,18 @@
       "categories": [],
       "prizes": [],
       "regulation": "https://www.tsf.org.tr/etkinlik/1102",
+      "source": "tsf"
+    },
+    {
+      "id": "tsf-100023",
+      "name": "2026 - 2027 Okul Sporları Final Yarışmaları",
+      "city": "Kırıkkale",
+      "start": "2027-05-09",
+      "end": "2027-05-13",
+      "type": "ulusal",
+      "categories": [],
+      "prizes": [],
+      "regulation": "https://www.tsf.org.tr/etkinlik/100023",
       "source": "tsf"
     },
     {
