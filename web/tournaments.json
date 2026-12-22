@@ -1,123 +1,23 @@
 {
-  "updated": "2026-12-21T11:36:53+00:00",
+  "updated": "2026-12-22T11:06:50+00:00",
   "tournaments": [
     {
-      "id": "cr-1570955",
-      "name": "Sivas 9. İmam Hatip Spor Oyunları Satranç Turnuvası",
-      "city": "Sivas",
+      "id": "cr-1570474",
+      "name": "2026-2027 Öğretim Yılı Okullararası Mahalli Küçükler Genel Satranç İl Yarışması",
+      "city": "Çorum",
       "start": "2026-12-21",
-      "end": "2026-12-21",
+      "end": "2026-12-22",
       "type": "il",
-      "timeControl": "10’+5’’",
-      "rounds": 5,
+      "timeControl": "35+30",
+      "rounds": 6,
       "categories": [
         {
           "name": "Genel",
-          "url": "https://chess-results.com/tnr1570955.aspx?lan=1"
+          "url": "https://chess-results.com/tnr1570474.aspx?lan=1"
         },
-        {
-          "name": "Kızlar",
-          "url": "https://chess-results.com/tnr1570960.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk beş dereceyi elde eden sporculara Madalya,",
-        "En iyi dereceyi elde eden üç kadın sporcuya Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.sivas.tsf.org.tr/images/Sivas_19_Mays_Atatrk_Anma_Genlik_ve_Spor_Bayram_Satran_Turnuvas.pdf"
-    },
-    {
-      "id": "cr-1571490",
-      "name": "Zeytinburnu İlçe Okul Sporları Satranç Turnuvası",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5''",
-      "rounds": 7,
-      "categories": [
-        {
-          "name": "Gençler Genel (2008-2012 Yılları ve Arası Doğumlu Sporcular)",
-          "url": "https://chess-results.com/tnr1571493.aspx?lan=1"
-        },
-        {
-          "name": "Yıldızlar Genel (2012-2014 Yılları ve Arası Doğumlu Sporcular)",
-          "url": "https://chess-results.com/tnr1571491.aspx?lan=1"
-        },
-        {
-          "name": "Yıldızlar Kızlar (2012-2014 Yılları ve Arası Doğumlu Kız Sporcular)",
-          "url": "https://chess-results.com/tnr1571492.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Genel (2015-2016 Yıllarında Doğan Sporcular)",
-          "url": "https://chess-results.com/tnr1571489.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Kızlar (2015-2016 Yıllarında Doğan Sporcular)",
-          "url": "https://chess-results.com/tnr1571490.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk dört dereceyi elde eden takımların sporcularına Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/zeytinburnu2026_yonerge.pdf"
-    },
-    {
-      "id": "cr-1571457",
-      "name": "2026-2027 Öğretim Yılı Esenyurt Gsim Okullar Arası Satranç Turnuvası",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5\"",
-      "rounds": 5,
-      "categories": [
-        {
-          "name": "Gençler Genel",
-          "url": "https://chess-results.com/tnr1571459.aspx?lan=1"
-        },
-        {
-          "name": "Gençler Kızlar",
-          "url": "https://chess-results.com/tnr1571462.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Genel",
-          "url": "https://chess-results.com/tnr1571452.aspx?lan=1"
-        },
-        {
-          "name": "Küçükler Kızlar",
-          "url": "https://chess-results.com/tnr1571454.aspx?lan=1"
-        },
-        {
-          "name": "Yıldızlar Genel",
-          "url": "https://chess-results.com/tnr1571455.aspx?lan=1"
-        },
-        {
-          "name": "Yıldızlar Kızlar",
-          "url": "https://chess-results.com/tnr1571457.aspx?lan=1"
-        }
-      ],
-      "prizes": [
-        "Her Kategoride; İlk dört dereceyi elde eden takımların sporcularına Madalya verilecektir."
-      ],
-      "source": "chess-results",
-      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/esenyurt2026_yonerge.pdf"
-    },
-    {
-      "id": "cr-1571464",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Gençler Kızlar",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
-      "rounds": 5,
-      "categories": [
         {
           "name": "Genel",
-          "url": "https://chess-results.com/tnr1571464.aspx?lan=1"
+          "url": "https://chess-results.com/tnr1572110.aspx?lan=1"
         }
       ],
       "prizes": [],
@@ -136,132 +36,6 @@
         {
           "name": "Genel",
           "url": "https://chess-results.com/tnr1570475.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1570484",
-      "name": "2026-2027 Öğretim Yılı Okullararası Mahalli Yıldızlargenel Satranç İl Yarışması",
-      "city": "Çorum",
-      "start": "2026-12-21",
-      "end": "2026-12-22",
-      "type": "il",
-      "timeControl": "35+30",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1570484.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1570486",
-      "name": "2026-2027 Öğretim Yılı Okullararası Mahalli Yıldız Kızlar Satranç İl Yarışması",
-      "city": "Çorum",
-      "start": "2026-12-21",
-      "end": "2026-12-22",
-      "type": "il",
-      "timeControl": "35+30",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1570486.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1571463",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Gençler Genel",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1571463.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1571453",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Küçükler Kızlar",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
-      "rounds": 6,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1571453.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1571458",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Yıldızlar Kızlar",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
-      "rounds": 5,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1571458.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1571456",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Yıldızlar Genel",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
-      "rounds": 5,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1571456.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
-    },
-    {
-      "id": "cr-1571451",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Küçükler Genel",
-      "city": "",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
-      "rounds": 5,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1571451.aspx?lan=1"
         }
       ],
       "prizes": [],
@@ -293,6 +67,122 @@
       "regulation": "http://ankara.tsf.org.tr/images/2026/okul_spr/il/minikler_b.pdf"
     },
     {
+      "id": "cr-1570486",
+      "name": "2026-2027 Öğretim Yılı Okullararası Mahalli Yıldız Kızlar Satranç İl Yarışması",
+      "city": "Çorum",
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "type": "il",
+      "timeControl": "35+30",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1570486.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1570484",
+      "name": "2026-2027 Öğretim Yılı Okullararası Mahalli Yıldızlargenel Satranç İl Yarışması",
+      "city": "Çorum",
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "type": "il",
+      "timeControl": "35+30",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1570484.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1566935",
+      "name": "Burdur / Çavdır Kaymakamlığı Cura Hızlı Satranç Turnuvası",
+      "city": "Burdur",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "type": "il",
+      "timeControl": "10\" + 5' EKLEMELİ TEMPO",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "10 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1566935.aspx?lan=1"
+        },
+        {
+          "name": "14 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1566936.aspx?lan=1"
+        },
+        {
+          "name": "18 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1566937.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk üç dereceyi elde eden sporculara Kupa, İlk on dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.burdur.tsf.org.tr/images/2025-2026/BURDUR_HIZLI_SATRAN_BURDUR_L_BRNCL_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1571446",
+      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Minikler (b) Genel",
+      "city": "",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1571446.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk dört dereceyi elde eden takımların sporcularına Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/sultanbeyli2026_yonerge.pdf"
+    },
+    {
+      "id": "cr-1571880",
+      "name": "2026-2027 Öğretim Yılı Esenyurt Gsim Okullar Arası Satranç Turnuvası",
+      "city": "",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "type": "il",
+      "timeControl": "15'+5\"",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Minikler A Genel",
+          "url": "https://chess-results.com/tnr1571876.aspx?lan=1"
+        },
+        {
+          "name": "Minikler A Kızlar",
+          "url": "https://chess-results.com/tnr1571877.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Genel",
+          "url": "https://chess-results.com/tnr1571878.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Kızlar",
+          "url": "https://chess-results.com/tnr1571880.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
       "id": "cr-1571449",
       "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Minikler (a) Kızlar",
       "city": "",
@@ -305,6 +195,57 @@
         {
           "name": "Genel",
           "url": "https://chess-results.com/tnr1571449.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1572063",
+      "name": "Zeytinburnu İlçe Okul Sporları Satranç Turnuvası",
+      "city": "",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "type": "il",
+      "timeControl": "15'+5''",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Minikler A Genel (2016-2018 Yılları ve Arası Doğumlu Sporcular)",
+          "url": "https://chess-results.com/tnr1572062.aspx?lan=1"
+        },
+        {
+          "name": "Minikler Kızlar (2016-2018 Yılları ve Arası Doğumlu Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1572063.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Genel (2019-2020 Yıllarında Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1572060.aspx?lan=1"
+        },
+        {
+          "name": "Minikler B Kızlar (2019-2020 Yıllarında Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1572061.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk dört dereceyi elde eden takımların sporcularına Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/zeytinburnu2026_yonerge.pdf"
+    },
+    {
+      "id": "cr-1571448",
+      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Minikler (a) Genel",
+      "city": "",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "type": "il",
+      "timeControl": "15'+5'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1571448.aspx?lan=1"
         }
       ],
       "prizes": [],
@@ -329,43 +270,25 @@
       "source": "chess-results"
     },
     {
-      "id": "cr-1571446",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Minikler (b) Genel",
-      "city": "",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
+      "id": "cr-1572088",
+      "name": "2026-2027 Tunceli Gağan Hızlı Satranç Turnuvası",
+      "city": "Tunceli",
+      "start": "2026-12-24",
+      "end": "2026-12-25",
       "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
+      "timeControl": "10+5",
       "rounds": 5,
       "categories": [
         {
           "name": "Genel",
-          "url": "https://chess-results.com/tnr1571446.aspx?lan=1"
+          "url": "https://chess-results.com/tnr1572088.aspx?lan=1"
         }
       ],
       "prizes": [
-        "Her Kategoride; İlk dört dereceyi elde eden takımların sporcularına Madalya verilecektir."
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara madalya verilecektir."
       ],
       "source": "chess-results",
-      "regulation": "http://www.istanbul.tsf.org.tr/images/turnuvalar/2027/okulspor/sultanbeyli2026_yonerge.pdf"
-    },
-    {
-      "id": "cr-1571448",
-      "name": "2026-2027 Öğretim Yılı Sultanbeyli Gençlik Spor İlçe Müdürlüğü Okullar Arası Sat Minikler (a) Genel",
-      "city": "",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "type": "il",
-      "timeControl": "15'+5'' Eklemeli Tempo",
-      "rounds": 5,
-      "categories": [
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1571448.aspx?lan=1"
-        }
-      ],
-      "prizes": [],
-      "source": "chess-results"
+      "regulation": "http://tunceli.tsf.org.tr/images/Tunceli_2026-2027_Gaan_Hzl_Satran_Ynergesi.pdf"
     },
     {
       "id": "tsf-1087",
