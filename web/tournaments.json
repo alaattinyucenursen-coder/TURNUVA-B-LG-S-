@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T12:18:13+00:00",
+  "updated": "2027-01-02T11:12:19+00:00",
   "tournaments": [
     {
-      "id": "cr-1577288",
+      "id": "cr-1577275",
       "name": "Rıfat Mert Akpınar Anı Elo Satranç Turnuvası",
       "city": "Konya",
       "start": "2027-01-01",
@@ -11,10 +11,6 @@
       "timeControl": "60'+30\"",
       "rounds": 7,
       "categories": [
-        {
-          "name": "8 Yaş",
-          "url": "https://chess-results.com/tnr1577288.aspx?lan=1"
-        },
         {
           "name": "10 Yaş",
           "url": "https://chess-results.com/tnr1577283.aspx?lan=1"
@@ -54,106 +50,70 @@
       "source": "chess-results"
     },
     {
-      "id": "cr-1577256",
-      "name": "Türkiye Küçükler Satranç Şampiyonası",
-      "city": "Ankara",
+      "id": "cr-1576647",
+      "name": "Mersinin Kurtuluşu Satranç Turnuvası",
+      "city": "Mersin",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "type": "il",
-      "timeControl": "45 dakika + hamle başına 30 saniye eklemeli tempo",
-      "rounds": 7,
+      "timeControl": "35'+30'' Eklemeli Tempo",
+      "rounds": 6,
       "categories": [
         {
-          "name": "7-10 Yaş Ankara İl Birinciliği U10 Genel",
-          "url": "https://chess-results.com/tnr1577255.aspx?lan=1"
+          "name": "8 Yaş ve Altı (2019-2020 Doğumlular)",
+          "url": "https://chess-results.com/tnr1576646.aspx?lan=1"
         },
         {
-          "name": "7-10 Yaş Ankara İl Birinciliği U10 Genel",
-          "url": "https://chess-results.com/tnr1577238.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U10 Kız",
-          "url": "https://chess-results.com/tnr1577256.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U10 Kız",
-          "url": "https://chess-results.com/tnr1577239.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U7 Genel",
-          "url": "https://chess-results.com/tnr1577248.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U7 Genel",
-          "url": "https://chess-results.com/tnr1577233.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U7 Kız",
-          "url": "https://chess-results.com/tnr1577249.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U7 Kız",
-          "url": "https://chess-results.com/tnr1577234.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U8 Genel",
-          "url": "https://chess-results.com/tnr1577251.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U8 Genel",
-          "url": "https://chess-results.com/tnr1577235.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U8 Kız",
-          "url": "https://chess-results.com/tnr1577250.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U8 Kız",
-          "url": "https://chess-results.com/tnr1577236.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U9 Genel",
-          "url": "https://chess-results.com/tnr1577252.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U9 Kız",
-          "url": "https://chess-results.com/tnr1577254.aspx?lan=1"
-        },
-        {
-          "name": "7-10 Yaş Ankara İl Birinciliği U9 Kız",
-          "url": "https://chess-results.com/tnr1577237.aspx?lan=1"
+          "name": "10 Yaş ve Altı (2017-2018 Doğumlular)",
+          "url": "https://chess-results.com/tnr1576647.aspx?lan=1"
         }
       ],
       "prizes": [
         "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya verilecektir."
       ],
       "source": "chess-results",
-      "regulation": "https://ankara.tsf.org.tr/images/2026/Il_Turnuvalar/kucukler_yas/kucukler_7_10.pdf"
+      "regulation": "http://www.mersin.tsf.org.tr/images/MERSNN_KURTULUU_SATRAN_TURNUVASI_YNERGES.pdf"
     },
     {
-      "id": "cr-1577229",
-      "name": "Türkiye Kupası Satranç Aydın İl Birinciliği",
-      "city": "Aydın",
+      "id": "cr-1577681",
+      "name": "7 Ocak Kurtuluş Kupası Satranç Turnuvası",
+      "city": "Osmaniye",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "type": "il",
-      "timeControl": "45 Dakika + Hamle Başına 30 Saniye Eklemeli Tempo",
-      "rounds": 7,
+      "timeControl": "35'+30\"",
+      "rounds": 6,
       "categories": [
         {
-          "name": "Açık",
-          "url": "https://chess-results.com/tnr1577229.aspx?lan=1"
+          "name": "8 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1577680.aspx?lan=1"
+        },
+        {
+          "name": "8 Yaş ve Kız",
+          "url": "https://chess-results.com/tnr1577679.aspx?lan=1"
+        },
+        {
+          "name": "10 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1577684.aspx?lan=1"
+        },
+        {
+          "name": "10 Yaş ve Altı Kız",
+          "url": "https://chess-results.com/tnr1577681.aspx?lan=1"
         }
       ],
       "prizes": [
-        "İlk üç dereceyi elde eden sporculara Kupa,",
-        "İlk on dereceyi elde eden sporculara Madalya verilecektir."
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa verilecektir.",
+        "Diğer Ödüller Kategorilerde oluşan final sıralamasına göre verilecek diğer ödüller aşağıdaki tablodaki gibidir.",
+        "Ayni Ödüller: Her Kategoride; Final Sıra Açık Kategori Diğer Kategoriler Açıklama 1.",
+        "₺ 3.000 ₺ Hediye çeki, yalnızca Boğaziçi Kırtasiye'de kullanılabilir.",
+        "₺ 2.000 ₺ 3.",
+        "₺"
       ],
       "source": "chess-results",
-      "regulation": "http://www.aydin.tsf.org.tr/images/Yonergeler2026/TRKYE_KUPASI_SATRAN_AYDIN_L_BRNCL_R1.pdf"
+      "regulation": "http://osmaniye.tsf.org.tr/images/OSMANYE_7_OCAK_KURTULU_KUPASI_SATRAN_TURNUVASI_YNERGES.pdf"
     },
     {
-      "id": "cr-1577098",
+      "id": "cr-1577096",
       "name": "İnegöl Hızlı Satranç Turnuvası",
       "city": "Bursa",
       "start": "2027-01-02",
@@ -177,14 +137,331 @@
         {
           "name": "A",
           "url": "https://chess-results.com/tnr1577098.aspx?lan=1"
-        },
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1577087.aspx?lan=1"
         }
       ],
       "prizes": [],
       "source": "chess-results"
+    },
+    {
+      "id": "cr-1577514",
+      "name": "Sarıkamış Şehitlerini Anma Satranç Turnuvası",
+      "city": "Kars",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "35 DAKİKA + HAMLE BAŞINA 30 SANİYE EKLEMELİ TEMPO",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1577514.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk dört dereceyi elde eden sporculara, en iyi dereceyi elde eden 8 yaş ve altı, 10 yaş ve altı sporculara ve en iyi dereceyi elde eden üç kadın sporcuya Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.kars.tsf.org.tr/images/2027_SARiKAMiS/KARS_SARIKAMI_EHTLERN_ANMA_SATRAN_TURNUVASI_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1577454",
+      "name": "Nevşehir Küçük Kızlar İl Birinciliği",
+      "city": "Nevşehir",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45+30",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "7 Yaş Kız 2020 Doğumlu",
+          "url": "https://chess-results.com/tnr1577447.aspx?lan=1"
+        },
+        {
+          "name": "08 -09 Yaş Kızlar 2018-2019 Doğumlular",
+          "url": "https://chess-results.com/tnr1577451.aspx?lan=1"
+        },
+        {
+          "name": "Küçükler Kız 10 Yaş 2017 Doğumlular",
+          "url": "https://chess-results.com/tnr1577454.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1577461",
+      "name": "Nevşehir Yıldızlar İl Birinciliği",
+      "city": "Nevşehir",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45+30",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "13 Yaş Genel 2014 Doğumlular",
+          "url": "https://chess-results.com/tnr1577456.aspx?lan=1"
+        },
+        {
+          "name": "14 Yaş Genel 2012-2013 Doğumlular",
+          "url": "https://chess-results.com/tnr1577461.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1577444",
+      "name": "Nevşehir Küçük Genel İl Birinciliği",
+      "city": "Nevşehir",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45+30",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "7 Yaş Genel 2020 Doğumlu",
+          "url": "https://chess-results.com/tnr1577432.aspx?lan=1"
+        },
+        {
+          "name": "08 Yaş Genel 2019 Doğumlular",
+          "url": "https://chess-results.com/tnr1577435.aspx?lan=1"
+        },
+        {
+          "name": "09 Yaş Genel 2018 Doğumlular",
+          "url": "https://chess-results.com/tnr1577439.aspx?lan=1"
+        },
+        {
+          "name": "10 Yaş Genel 2017 Doğumlular",
+          "url": "https://chess-results.com/tnr1577441.aspx?lan=1"
+        },
+        {
+          "name": "11 Yaş Genel 2016 Doğumlular",
+          "url": "https://chess-results.com/tnr1577442.aspx?lan=1"
+        },
+        {
+          "name": "12 Yaş Genel 2015 Doğumlular",
+          "url": "https://chess-results.com/tnr1577444.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1577499",
+      "name": "2026-2027 Hızlı Satranç Çaycuma İlçe Birinciliği",
+      "city": "Zonguldak",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "type": "il",
+      "timeControl": "10' + 5\" Eklemeli Tempo",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Açık (2020 ve Önceki Yıllarda Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1577499.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk dereceyi elde eden sporcuya Kupa,",
+        "İlk dört dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "https://zonguldak.tsf.org.tr/images/HIZLI_SATRAN_AYCUMA_LE_BRNCL.pdf"
+    },
+    {
+      "id": "cr-1577455",
+      "name": "Erzurum Kadınlar İl Birinciliği",
+      "city": "Erzurum",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45'+30 \"",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Satranç Turnuvası",
+          "url": "https://chess-results.com/tnr1577455.aspx?lan=1"
+        }
+      ],
+      "prizes": [],
+      "source": "chess-results"
+    },
+    {
+      "id": "cr-1577729",
+      "name": "Erzincan Gençler Satranç Erzincan İl Birinciliği",
+      "city": "Erzincan",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45'+30''",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Açık",
+          "url": "https://chess-results.com/tnr1577729.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://erzincan.tsf.org.tr/images/ERZNCAN__YILDIRIM_SATRAN_ERZNCAN_BRNCL_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1577374",
+      "name": "2027 Tokat Hızlı Satranç İl Birinciliği",
+      "city": "Tokat",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "type": "il",
+      "timeControl": "10'+5\"",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1577374.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.tokat.tsf.org.tr/images/2027/HIZLI_SATRAN_TOKAT_L_BRNCL.pdf"
+    },
+    {
+      "id": "cr-1577574",
+      "name": "Isparta Şampiyona Hazırlık 2 Satranç Turnuvası",
+      "city": "Isparta",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "35'+30'' Eklemeli Tempo",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "7 Yaş",
+          "url": "https://chess-results.com/tnr1577578.aspx?lan=1"
+        },
+        {
+          "name": "8 Yaş",
+          "url": "https://chess-results.com/tnr1577577.aspx?lan=1"
+        },
+        {
+          "name": "10 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1577576.aspx?lan=1"
+        },
+        {
+          "name": "12 Yaş ve Altı",
+          "url": "https://chess-results.com/tnr1577575.aspx?lan=1"
+        },
+        {
+          "name": "Açık",
+          "url": "https://chess-results.com/tnr1577574.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara ve en iyi kadın sporcuya Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://isparta.tsf.org.tr/images/ISPARTA_AMPYONA_HAZIRLIK-2_SATRAN_TURNUVASI_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1577251",
+      "name": "Türkiye Küçükler Satranç Şampiyonası",
+      "city": "Ankara",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45 dakika + hamle başına 30 saniye eklemeli tempo",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği - U10 Genel (2017 Yılında Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1577255.aspx?lan=1"
+        },
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği - U10 Kız (2017 Yılında Doğan Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1577256.aspx?lan=1"
+        },
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği - U7 Genel (2020 Yılında Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1577248.aspx?lan=1"
+        },
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği - U7 Kız (2020 Yılında Doğan Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1577249.aspx?lan=1"
+        },
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği - U8 Genel (2019 Yılında Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1577251.aspx?lan=1"
+        },
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği - U9 Genel (2018 Yılında Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1577252.aspx?lan=1"
+        },
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği - U9 Kız (2018 Yılında Doğan Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1577254.aspx?lan=1"
+        },
+        {
+          "name": "7-10 Yaş Ankara İl Birinciliği -u8 Kız (2019 Yılında Doğan Kız Sporcular)",
+          "url": "https://chess-results.com/tnr1577250.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "https://ankara.tsf.org.tr/images/2026/Il_Turnuvalar/kucukler_yas/kucukler_7_10.pdf"
+    },
+    {
+      "id": "cr-1577543",
+      "name": "Denizli Emktarlar İl Birinciliği",
+      "city": "Denizli",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45'+30''",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Emektarlar",
+          "url": "https://chess-results.com/tnr1577543.aspx?lan=1"
+        },
+        {
+          "name": "Kıdemli Emektarlar",
+          "url": "https://chess-results.com/tnr1577545.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "Her Kategoride; İlk üç dereceyi elde eden sporculara Kupa, 4.-10. ve arası dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://denizli.tsf.org.tr/images/DENZL_EMEKTARLAR_SATRAN_DENZL_L_BRNCL_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1577427",
+      "name": "2026 Burdur Kadınlar İl Birinciliği",
+      "city": "Burdur",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45'+30\"",
+      "rounds": 5,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1577427.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk üç dereceyi elde eden sporculara Kupa verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.burdur.tsf.org.tr/images/26-27/kadinlarburdur/BURDUR__TRKYE_KADINLAR_SATRAN_BURDUR_L_BRNCL_YNERGES.pdf"
     },
     {
       "id": "cr-1577073",
@@ -194,15 +471,11 @@
       "end": "2027-01-03",
       "type": "il",
       "timeControl": "45'+30'' EKLEMELİ ZAMAN TEMPOSU",
-      "rounds": 7,
+      "rounds": 6,
       "categories": [
         {
           "name": "Genel",
           "url": "https://chess-results.com/tnr1577073.aspx?lan=1"
-        },
-        {
-          "name": "Genel",
-          "url": "https://chess-results.com/tnr1577061.aspx?lan=1"
         }
       ],
       "prizes": [
@@ -210,6 +483,48 @@
       ],
       "source": "chess-results",
       "regulation": "http://yalova.tsf.org.tr/images/YALOVA_TRKYE_KUPASI_SATRAN_YALOVA_L_BRNCL_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1577421",
+      "name": "Türkiye Kupası Satranç Manisa İl Birinciliği",
+      "city": "Manisa",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "45' + 30''",
+      "rounds": 6,
+      "categories": [
+        {
+          "name": "Genel (2020 ve Önceki Yıllarda Doğan Sporcular)",
+          "url": "https://chess-results.com/tnr1577421.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk üç dereceyi elde eden sporculara Kupa, 4. ve 5. dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "https://manisa.tsf.org.tr/images/2026-2027/MANSA_TRKYE_KUPASI_SATRAN_MANSA_L_BRNCL_YNERGES.pdf"
+    },
+    {
+      "id": "cr-1577380",
+      "name": "2027 Tokat Yıldırım Satranç İl Birinciliği",
+      "city": "Tokat",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "type": "il",
+      "timeControl": "3'+2\"",
+      "rounds": 7,
+      "categories": [
+        {
+          "name": "Genel",
+          "url": "https://chess-results.com/tnr1577380.aspx?lan=1"
+        }
+      ],
+      "prizes": [
+        "İlk üç dereceyi elde eden sporculara Madalya verilecektir."
+      ],
+      "source": "chess-results",
+      "regulation": "http://www.tokat.tsf.org.tr/images/2027/HIZLI_SATRAN_TOKAT_L_BRNCL.pdf"
     },
     {
       "id": "tsf-1089",
